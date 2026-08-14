@@ -1,0 +1,16 @@
+---
+title: Self-calling functions
+description: IIFE syntax, private scope, and async bootstraps.
+icon: RefreshCw
+full: true
+---
+
+A self-calling function (IIFE) runs as soon as it is defined. Modules and `let` replaced most of its old jobs, but the pattern is still worth knowing.
+
+<CardDeck topic="iife" title="Self-calling functions" />
+
+```js
+(function () {
+  const isolated = true;
+})();
+```

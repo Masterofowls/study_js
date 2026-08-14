@@ -1,0 +1,13 @@
+{
+  "title": "Data",
+  "pages": [
+    "numbers-math",
+    "strings",
+    "arrays",
+    "objects",
+    "convert",
+    "json",
+    "dates",
+    "sets-maps"
+  ]
+}

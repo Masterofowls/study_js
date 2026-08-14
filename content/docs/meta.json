@@ -1,0 +1,24 @@
+{
+  "title": "JS Flip",
+  "root": true,
+  "pages": [
+    "index",
+    "how-to-study",
+    "infinite",
+    "practice",
+    "---Language---",
+    "...language",
+    "---Data---",
+    "...data",
+    "---Control and async---",
+    "...control",
+    "---Browser---",
+    "...browser",
+    "---OOP---",
+    "...oop",
+    "---Advanced---",
+    "...advanced",
+    "---TypeScript and React---",
+    "...frameworks"
+  ]
+}

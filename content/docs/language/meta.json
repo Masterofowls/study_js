@@ -1,0 +1,15 @@
+{
+  "title": "Language",
+  "pages": [
+    "fundamentals",
+    "modern-es6",
+    "operators",
+    "booleans",
+    "functions",
+    "arrow-functions",
+    "iife",
+    "closures",
+    "destructuring",
+    "import-export"
+  ]
+}

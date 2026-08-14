@@ -1,0 +1,16 @@
+---
+title: React
+description: Components, state, effects, hooks, and Next.js client islands.
+icon: Atom
+full: true
+---
+
+React is a UI library. These cards cover components, state, effects, and how this site uses client islands.
+
+<CardDeck topic="react" title="React" />
+
+## Keep in mind
+
+- Components return UI from props. Do not mutate props or state in place.
+- Effects run after paint. Clean up subscriptions in the return function.
+- In Next.js, add `"use client"` only where state or effects are required.
